@@ -37,18 +37,19 @@
         <img src="images/Ollie.jpg" class="card-img-top" alt="">
         <div class="card-body">
           <h5 class="card-title">Want to check the weather?</h5>
-          <form>
+          <form id="weather-form">
             <div class="mb-3">
-              <input class="form" id="city-input" placeholder = "enter a city...">
+              <input class="form" id="city-input" placeholder="enter a city..." aria-label="City">
             </div>
+            <p id="weather-message" aria-live="polite"></p>
             <ul>
-              <li>Temperature: <p id = "temp" class = "weather-display temp"></p></li>
-              <li>Wind velocity: <p id = "wind" class = "weather-display wind"></p></li>
-              <li>Description: <p id = "desc" class = "weather-display desc"></p></li>
+              <li>Temperature: <p id="temp" class="weather-display temp"></p></li>
+              <li>Wind velocity: <p id="wind" class="weather-display wind"></p></li>
+              <li>Description: <p id="desc" class="weather-display desc"></p></li>
             </ul>
-            <div class="btn-group btn-group-lg" role="group" aria-label="Basic example">
-              <button type="button" id = "submit" class="btn btn-warning">submit</button>
-              <button type="button" id = "clear" class="btn btn-warning">clear</button>
+            <div class="btn-group btn-group-lg" role="group" aria-label="Weather actions">
+              <button type="submit" id="submit" class="btn btn-warning">submit</button>
+              <button type="button" id="clear" class="btn btn-warning">clear</button>
             </div>
           </form>
           
