@@ -140,3 +140,9 @@ p{
         height:50%;
     }
 }
+
+/* The card photo (a toy in a raincoat by a rainy window): show its middle,
+   where the toy is, rather than the blurry top */
+.card img.weather-card-img {
+    object-position: center 60%;
+}
