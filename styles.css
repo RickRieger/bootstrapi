@@ -112,25 +112,26 @@ body {
 }
 
 
-/* @media only screen and (max-width: 1100px) {
+/* Phones: stack the card above the carousel instead of squeezing them
+   side by side (the same layout the weather and jokes pages use) */
+@media only screen and (max-width: 600px) {
     .api-section {
-      height:90vh;
-      flex-direction:column-reverse;
-      align-items: center;
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
     }
-    .api-content{
-        width:70%;
-        height:40%;
-        margin:auto;
-        display:flex;
-        justify-content: center;
- 
+    .api-content,
+    .api-content2 {
+        width: 100%;
+        height: auto;
     }
-    .api-content2{
-        width:90%;
-        height:40%;
+    .card {
+        width: 100%;
     }
-    .carousel{
-        width:100%;
+    .card img {
+        height: 260px;
     }
-  } */
+    .carousel-item img {
+        height: 300px;
+    }
+}
