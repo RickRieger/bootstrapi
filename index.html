@@ -9,17 +9,17 @@
     <!-- Bootstrap CSS and JS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js" integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2026-12-02">
 </head>
 <body>
     <nav class="navbar navbar-expand-sm ">
         <a href="index.html" id="brand" class="navbar-brand">API, JSON, and BOOTSTRAP</a>
-        <button class="navbar-toggler navbar-light" data-bs-toggle="collapse" data-bs-target="#navbar-menu">
+        <button class="navbar-toggler navbar-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Open menu">
           <span class="navbar-toggler-icon bg-warning"></span>
         </button>
         <div class="collapse navbar-collapse" id = "navbar-menu">
           <ul class="navbar-nav">
-            <li class="nav-itemn ">
+            <li class="nav-item">
               <a href="index.html" class="nav-link">Random Dogs</a>
             </li>
             <li class="nav-item ">
@@ -35,11 +35,11 @@
 
         <div class="api-content">
             <div class="card">
-              <img class="card-img-top" src="https://images.dog.ceo/breeds/affenpinscher/n02110627_12272.jpg" alt="Card image cap">
+              <img class="card-img-top" src="https://images.dog.ceo/breeds/affenpinscher/n02110627_12272.jpg" alt="An affenpinscher, a small shaggy black dog">
               <div class="card-body">
                 <h2 class="card-title">Random Dogs</h2>
                 <p class="card-text">Click the button below to see amazing canines!</p>
-                <a href="#" class="btn btn-warning">Woof!</a>
+                <button type="button" id="woof" class="btn btn-warning">Woof!</button>
               </div>
             </div>
         </div>
@@ -63,6 +63,6 @@
         
         
    
-    <script src="main.js"></script>
+    <script src="main.js?v=2026-12-02"></script>
 </body>
 </html>
